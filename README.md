@@ -4,7 +4,11 @@
 
 📸 Dashboard overview
 
-<img width="1920" height="1080" alt="olist_dashboard_page1 (1)" src="https://github.com/user-attachments/assets/4855f5d9-3da5-404d-bc1c-ae95e605f095" />
+<img width="1617" height="902" alt="Screenshot 2026-12-14 134053" src="https://github.com/user-attachments/assets/6ce787af-bc29-49b4-a7ff-1754a8f2b6eb" />
+
+<img width="1617" height="902" alt="image" src="https://github.com/user-attachments/assets/56b6bb3c-7b74-448e-8fd9-dde65273a12e" />
+
+<img width="1610" height="897" alt="image" src="https://github.com/user-attachments/assets/0bee72b9-ea51-489d-b098-29f7dc00af48" />
 
 
 Olist is a Brazilian online marketplace. This project analyses its order data to answer one business question: **why don’t customers come back?**
