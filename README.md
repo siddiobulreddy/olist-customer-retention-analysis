@@ -4,7 +4,8 @@
 
 📸 Dashboard overview
 
-## 📌 Overview
+<img width="1920" height="1080" alt="olist_dashboard_page1 (1)" src="https://github.com/user-attachments/assets/4855f5d9-3da5-404d-bc1c-ae95e605f095" />
+
 
 Olist is a Brazilian online marketplace. This project analyses its order data to answer one business question: **why don’t customers come back?**
 
